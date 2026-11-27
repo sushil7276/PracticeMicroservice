@@ -1,5 +1,6 @@
 package com.java.userservice.dto;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import com.java.userservice.models.RoleBasedAuthority;
 
 public final class Dto {
@@ -21,6 +22,7 @@ public final class Dto {
             Integer credentialId,
             String username,
             String password,
+            @JsonProperty(access = JsonProperty.Access.READ_ONLY)
             RoleBasedAuthority roleBasedAuthority
 
     ) {

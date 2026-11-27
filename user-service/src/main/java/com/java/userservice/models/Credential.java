@@ -19,7 +19,7 @@ public class Credential {
     private String password;
 
     @Enumerated(EnumType.STRING)
-    @Column(name = "role")
+    @Column(name = "role",nullable = false)
     private RoleBasedAuthority roleBasedAuthority;
 
     @JsonIgnore  // tells jackson not to include this field in JSON output
